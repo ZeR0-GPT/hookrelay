@@ -1,0 +1,11 @@
+[sources.github]
+secret = "change-me"
+signature_header = "X-Hub-Signature-256"
+destinations = ["http://localhost:9000/github"]
+
+[sources.shop]
+secret = "change-me-too"
+destinations = [
+    "http://localhost:9000/orders",
+    "http://localhost:9001/analytics",
+]
